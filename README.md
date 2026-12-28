@@ -37,4 +37,4 @@ This project helped me practice responsive web design, JavaScript interactions, 
 **Saleha Khalid**
 
 - GitHub: https://github.com/SalehaKhalid
-- LinkedIn: https://www.linkedin.com/in/saleha-khalid-b7a837326
+- LinkedIn: https://lnkd.in/p/drV4kSzQ
